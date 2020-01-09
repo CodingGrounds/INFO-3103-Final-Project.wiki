@@ -1,0 +1,1 @@
+Initial pass at ERD for the database: https://dbdiagram.io/d/5e178cfd6ef5ab67de30e542
